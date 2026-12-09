@@ -1,0 +1,37 @@
+@import "../vars.scss";
+
+.maintenance {
+  min-height: calc(100svh - 2 * #{$body-padding});
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $primary;
+  border-radius: $banner-border-radius;
+  padding: 2rem 1rem;
+
+  .maintenance__card {
+    max-width: 640px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    text-align: center;
+    color: $white;
+  }
+
+  .maintenance__logo {
+    width: clamp(180px, 15vw, 300px);
+  }
+
+  .maintenance__title {
+    font-family: var(--font-hammersmith-one), $font-title, sans-serif;
+    font-weight: 400;
+    font-size: clamp(28px, 3vw, 44px);
+  }
+
+  .maintenance__text {
+    font-family: var(--font-poppins), $font-content, sans-serif;
+    font-size: $fontsize-content;
+    line-height: 1.6;
+  }
+}
